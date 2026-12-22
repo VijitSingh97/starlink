@@ -96,7 +96,7 @@ jobs:
             grpcurl_1.9.4-3_source.tar.gz SHA256SUMS --verify-tag \
             --repo "$GITHUB_REPOSITORY" --title "starlink $RELEASE_TAG" \
             --notes 'Name each device from its newest DHCP lease so renamed hosts stop flipping back to old names, and list devices that hold an unexpired lease but are missing from the router client list. Packages bundle a rebuilt grpcurl 1.9.4-3 (Go 1.27.4, patched x/net, x/crypto and OpenTelemetry trace), and Linux and macOS clients pass vulnerability scans before publication.'
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: public
 
